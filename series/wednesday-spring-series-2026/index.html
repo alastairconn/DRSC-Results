@@ -12,8 +12,10 @@
     h1 { margin: 0 0 4px; color: var(--drsc-blue); font-size: 22px; text-align: center; }
     .sub { text-align: center; color: #666; font-size: 13px; margin-bottom: 12px; }
     .note { background: #eef3fb; border-left: 4px solid var(--drsc-blue); padding: 10px 12px; border-radius: 6px; font-size: 12px; line-height: 1.5; }
-    .sub-series { margin-top: 28px; padding-top: 18px; border-top: 2px solid #d7deea; }
-    h2 { margin: 0 0 8px; color: var(--drsc-blue); font-size: 18px; text-align: center; }
+    .series-bar { display: flex; gap: 12px; align-items: stretch; margin-top: 20px; padding: 10px; background: #eef3fb; border-radius: 8px; }
+    .series-title { flex: 1 1 0; min-width: 160px; text-align: center; padding: 10px 8px; font-size: 18px; font-weight: 700; color: var(--drsc-blue); background: #fff; border: 1px solid #d7deea; border-radius: 6px; text-decoration: none; }
+    .series-title:hover, .series-title:focus { background: var(--drsc-blue); color: #fff; }
+    .series-section { margin-top: 20px; padding-top: 14px; border-top: 2px solid #d7deea; scroll-margin-top: 12px; }
     .back { margin-top: 8px; font-size: 12px; }
     .back a { color: var(--drsc-blue); text-decoration: none; font-weight: 700; }
     .table-wrap { margin-top: 12px; }
@@ -40,10 +42,18 @@
   <div class="wrap">
     <div class="intro">
     <h1>Wednesday Spring Series 2026</h1>
-    <div class="sub">Derwent Reservoir Sailing Club &bull; 18 races &bull; Wed Apr 1–Wed May 6 &bull; Generated 12:30 30/12/2026</div>
+    <div class="sub">Derwent Reservoir Sailing Club &bull; 18 races &bull; Wed Apr 1–Wed May 6 &bull; Generated 14:08 30/12/2026</div>
     <div class="note">Wednesdays, 1/4/2026–6/5/2026 • RYA Appendix A low point • Ties averaged • 9 discards • OOD = average of other races • One line per Helm Name (boats combined)</div>
     <div class="back"><a href="../index.html">&laquo; All series</a></div>
     </div>
+    <div class="series-bar">
+      <a class="series-title" href="#series-0">Overall Series</a>
+      <a class="series-title" href="#series-1">ILCA Series</a>
+      <a class="series-title" href="#series-2">GP14 Series</a>
+      <a class="series-title" href="#series-3">Youth &amp; Junior Series</a>
+    </div>
+    <section class="series-section" id="series-0">
+      <div class="note">Wednesdays, 1/4/2026–6/5/2026 • RYA Appendix A low point • Ties averaged • 9 discards • OOD = average of other races • One line per Helm Name (boats combined)</div>
 <div class="table-wrap">
       <table>
         <thead><tr><th>Rank</th><th>Helm Name</th><th>Crew</th><th>Boats Sailed</th><th>Races</th><th class="nowrap">R1<span class="subhead">Wed Apr 1</span></th><th class="nowrap">R2<span class="subhead">Wed Apr 1</span></th><th class="nowrap">R3<span class="subhead">Wed Apr 1</span></th><th class="nowrap">R1<span class="subhead">Wed Apr 8</span></th><th class="nowrap">R2<span class="subhead">Wed Apr 8</span></th><th class="nowrap">R3<span class="subhead">Wed Apr 8</span></th><th class="nowrap">R1<span class="subhead">Wed Apr 15</span></th><th class="nowrap">R2<span class="subhead">Wed Apr 15</span></th><th class="nowrap">R3<span class="subhead">Wed Apr 15</span></th><th class="nowrap">R1<span class="subhead">Wed Apr 22</span></th><th class="nowrap">R2<span class="subhead">Wed Apr 22</span></th><th class="nowrap">R3<span class="subhead">Wed Apr 22</span></th><th class="nowrap">R1<span class="subhead">Wed Apr 29</span></th><th class="nowrap">R2<span class="subhead">Wed Apr 29</span></th><th class="nowrap">R3<span class="subhead">Wed Apr 29</span></th><th class="nowrap">R1<span class="subhead">Wed May 6</span></th><th class="nowrap">R2<span class="subhead">Wed May 6</span></th><th class="nowrap">R3<span class="subhead">Wed May 6</span></th><th>Total</th><th>Nett</th></tr></thead>
@@ -103,8 +113,8 @@
         </tbody>
       </table>
     </div>
-    <section class="sub-series">
-      <h2>ILCA Series</h2>
+    </section>
+    <section class="series-section" id="series-1">
       <div class="note">Wednesdays, 1/4/2026–6/5/2026 • ILCA 7 / ILCA 6 / ILCA 4 • RYA Appendix A low point • Ties averaged • 9 discards • OOD = average of other races • One line per Helm Name (boats combined)</div>
 <div class="table-wrap">
       <table>
@@ -133,8 +143,7 @@
       </table>
     </div>
     </section>
-    <section class="sub-series">
-      <h2>GP14 Series</h2>
+    <section class="series-section" id="series-2">
       <div class="note">Wednesdays, 1/4/2026–6/5/2026 • RYA Appendix A low point • Ties averaged • 7 discards • OOD = average of other races • One line per Helm Name (boats combined)</div>
 <div class="table-wrap">
       <table>
@@ -149,8 +158,7 @@
       </table>
     </div>
     </section>
-    <section class="sub-series">
-      <h2>Youth &amp; Junior Series</h2>
+    <section class="series-section" id="series-3">
       <div class="note">Wednesdays, 1/4/2026–6/5/2026 • RYA Appendix A low point • Ties averaged • 7 discards • OOD = average of other races • One line per Helm Name (boats combined)</div>
 <div class="table-wrap">
       <table>
